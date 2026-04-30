@@ -50,6 +50,32 @@ nav ul li a {
     color: black;
     text-align: center;
 }
+
+ 
+.hero h1,
+.hero p,
+.hero .btn {
+    transition: 0.3s;
+}
+
+ 
+.hero h1:hover {
+    color: red;
+    transform: scale(1.1);
+}
+
+ 
+.hero p:hover {
+    color: blue;
+}
+
+ 
+.hero .btn:hover {
+    background: black;
+    color: white;
+    transform: scale(1.05);
+}
+
 }
 
 .hero h1 {
