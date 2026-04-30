@@ -41,11 +41,15 @@ nav ul li a {
 }
 
 .hero {
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://placehold.co/1200x600/34495e/ffffff?text=Shop+Banner');
-    background-size: cover;
+    height: 90vh;
+    background: url('https://measuregroup.co.uk/wp-content/uploads/2024/01/shopping-mall-bg-1024x576.png') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     color: white;
     text-align: center;
-    padding: 6rem 2rem;
+}
 }
 
 .hero h1 {
